@@ -1,16 +1,18 @@
-## Hi there 👋
+## 👋 HI, I'm Shahzaib
 
-<!--
-**shahzaib-py/shahzaib-py** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Backend Developer with experience in Python, FastAPI, Flask  
+🤖 Working on AI automation & voice-based systems  
+📊 Experienced with APIs, databases, and integrations  
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
+- Python, FastAPI, Flask
+- SQL, PostgreSQL
+- Git, GitHub
+- APIs, Make.com, Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Projects
+- AI Receptionist (Voice + Chat)
+- API → Make → Google Sheets Automation
+- Portfolio Website
+
+📫 Reach me at: shahzaib2nd2@gmail.com
