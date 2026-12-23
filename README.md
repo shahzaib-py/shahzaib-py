@@ -1,18 +1,29 @@
-## 👋 HI, I'm Shahzaib
+# Hi, I'm Shahzaib 👋
 
-🚀 Backend Developer with experience in Python, FastAPI, Flask  
-🤖 Working on AI automation & voice-based systems  
-📊 Experienced with APIs, databases, and integrations  
+**Backend Developer · AI & Automation Engineer**
+
+I build backend systems, API integrations, and AI-powered automations that remove manual work from business operations. My focus is Python services, conversational AI (voice and chat), and connecting SaaS tools into reliable workflows.
+
+---
+
+### 🔧 What I Do
+- **Backend development:** REST APIs with FastAPI and Flask, authentication, background jobs, and database design
+- **AI automation:** voice and chat assistants that handle calls, answer questions, and book appointments
+- **Integrations:** connecting CRMs, project-management tools, spreadsheets, and third-party APIs through webhooks and scheduled syncs
+- **Workflow automation:** no-code/low-code pipelines with Make.com, n8n, and Zapier, plus custom code where they fall short
 
 ### 🛠️ Tech Stack
-- Python, FastAPI, Flask
-- SQL, PostgreSQL
-- Git, GitHub
-- APIs, Make.com, Automation
+**Languages:** Python, SQL, JavaScript
+**Frameworks:** FastAPI, Flask
+**Databases:** PostgreSQL, MySQL, SQLite
+**AI & Voice:** LLM APIs, prompt engineering, speech-to-text and text-to-speech
+**Automation:** Make.com, n8n, Zapier, Webhooks, REST and GraphQL APIs
+**Tools:** Git, GitHub, Docker, Linux, Postman
 
-### 📌 Featured Projects
-- AI Receptionist (Voice + Chat)
-- API → Make → Google Sheets Automation
-- Portfolio Website
+### 📈 Currently
+- Building SaaS integrations for project-management platforms
+- Exploring LLM agents and tool-calling for business automation
 
-📫 Reach me at: shahzaib2nd2@gmail.com
+### 📫 Let's Connect
+📧 shahzaib2nd2@gmail.com
+💼 Open to freelance work and collaborations on backend, AI, and automation projects
